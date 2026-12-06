@@ -31,7 +31,7 @@ nfew/aio-dynamic-push:latest
 ghcr.io/screego/server:1
 rustdesk/rustdesk-server-s6:latest
 p3terx/ariang:latest
-viklion/powercontrol:dev
+viklion/powercontrol:latest
 unilei/aipan-netdisk-search-simple
 youshandefeiyang/allinone
 awesometic/h5ai
