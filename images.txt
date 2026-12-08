@@ -7,6 +7,7 @@ ghcr.io/pdfcrafttool/pdfcraft:latest
 ghcr.io/gavinliuisme/ws-scrcpy:latest
 ghcr.io/home-assistant/home-assistant:stable
 ghcr.io/metacubex/metacubexd:latest
+ghcr.io/metacubex/metacubexd:v1.277.1
 metacubex/mihomo:latest
 nickfedor/watchtower:latest
 xiaoyaliu/alist:latest
