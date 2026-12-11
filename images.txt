@@ -19,7 +19,6 @@ xhofe/alist:latest
 xinjiawei1/emby_unlockd:latest
 hectorqin/reader-pro:latest
 portainer/portainer-ce:latest
-6053537/portainer-ce:latest
 qdtoday/qd:latest
 looby/aliyundrive-subscribe:latest
 easychen/cookiecloud:latest
